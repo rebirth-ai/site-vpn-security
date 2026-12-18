@@ -1,0 +1,53 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VPNとシークレットモードの違い｜履歴・通信・追跡の範囲を確認 | VPNセキュリティラボ</title><meta name="description" content=""><link rel="canonical" href="https://vpn-security-lab.com/2026/12/06/vpn-private-browsing-privacy-differences/">
+<meta property="og:type" content="article"><meta property="og:title" content="VPNとシークレットモードの違い｜履歴・通信・追跡の範囲を確認 | VPNセキュリティラボ"><meta property="og:url" content="https://vpn-security-lab.com/2026/12/06/vpn-private-browsing-privacy-differences/"><meta property="og:site_name" content="VPNセキュリティラボ">
+<style>:root{--fg:#222;--bg:#fafafa;--link:#00695c;--hd:#00695c;--hdfg:#fff;--nt:#f1f1f1;--ac:#00695c;--h2bg:#f3f3f3;--bd:#e0e0e0;--card:#fff}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;color:var(--fg);background:var(--bg)}
+a{color:var(--link)}header.site{background:var(--hd);color:var(--hdfg);padding:14px 16px}header.site a{color:var(--hdfg);text-decoration:none;font-weight:700;font-size:1.2rem}
+header.site p{margin:2px 0 0;font-size:.8rem;opacity:.8}.notice{background:var(--nt);color:var(--fg);font-size:.8rem;padding:8px 16px;text-align:center}
+main{max-width:820px;margin:0 auto;padding:20px 16px 40px}article img{max-width:100%;height:auto}article iframe{max-width:100%}
+h1{font-size:1.6rem;line-height:1.4;margin:.2em 0 .3em}.date{font-size:.85rem;opacity:.7;margin-bottom:1.2em}
+article h2{border-left:5px solid var(--ac);padding:.3em .6em;background:var(--h2bg);font-size:1.3rem;margin-top:2em}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}article td,article th{border:1px solid var(--bd);padding:6px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:14px}.cards li{border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--card)}
+.cards a{display:flex;gap:12px;text-decoration:none;color:inherit;padding:10px}.cards img{width:120px;height:80px;object-fit:cover;flex:none;border-radius:4px}
+.cards .t{font-weight:700;line-height:1.5}.cards .d{font-size:.8rem;opacity:.7}.pager{display:flex;justify-content:space-between;margin-top:24px}
+footer.site{border-top:1px solid var(--bd);padding:20px 16px;text-align:center;font-size:.8rem;opacity:.8}</style></head><body>
+<header class="site"><a href="/">VPNセキュリティラボ</a><p>VPN とネットの安全の基礎知識</p></header><div class="notice">現在サイトを復旧中のため、一部の画像やページを表示できない場合があります。</div>
+<main><article><h1>VPNとシークレットモードの違い｜履歴・通信・追跡の範囲を確認</h1><div class="date">2026-12-06</div><p><img src="/img/f0df1b80374389f2.jpg" alt=""></p><p>「シークレットモードなら、VPNと同じようにネット上でも匿名になれる？」と迷うことはありませんか。結論から言うと、両者の役割は違います。シークレットモードは主に、使い終わった後にブラウザーが端末へ残す履歴などを制限する機能です。一方のVPNは、通信をVPNサーバー経由にする仕組みです。どちらも、ログイン先のサイトからの追跡や詐欺をすべて防ぐものではありません。この記事では、Chromeのパソコン版を例に、残る情報と確認すべき点を整理します。</p>
+<h2>シークレットモードで端末に残る情報は？</h2>
+<h3>終了するにはすべてのウィンドウを閉じる</h3>
+<p>Google Chromeのヘルプによると、シークレット ウィンドウを開くと、通常とは別のブラウジングセッションが始まります。シークレット ウィンドウをすべて閉じるとセッションが終了します。複数のウィンドウを開いた場合、一つだけ閉じても残りのウィンドウでセッションが続きます。作業が終わったら、開いているシークレット ウィンドウをすべて閉じたか確認しましょう。</p>
+<p>セッション中は、サイトを動かすためにCookieやサイトデータの一部が一時的に保存されます。Googleはセッション終了後、Chromeがそれらを削除し、アクセスしたサイトの記録を保持しないと説明しています。これは通常のブラウザー履歴に残す情報の話であり、閲覧中からすべての情報が消えているという意味ではありません。</p>
+<h3>ダウンロードやブックマークは残る</h3>
+<p>Googleの説明では「ダウンロードしたファイルは、削除するまでデバイスに保存されます」。仕事の資料や画像を保存した後は、共有端末のダウンロードフォルダも忘れず確認してください。追加したブックマークも残ります。ブラウザーを閉じれば端末上のファイルまで自動で消える、とは考えないことが大切です。</p>
+<p>共有端末では、作業前に保存先と、終了後に残してよいものを決めておきます。自分のファイルだけを扱い、他の人のデータや組織が保存を義務づけた記録を勝手に消さないようにしましょう。ブラウザーや管理者による設定が異なるときは、その端末の利用ルールを優先してください。</p>
+
+<p>{{inline_one}}</p>
+<p><img src="/img/79b83714aa183e46.jpg" alt=""></p><h2>VPNとの違いは「どこを守るか」</h2>
+<h3>VPNは通信経路に関わる</h3>
+<p>VPNは一般に、端末からVPNサーバーまで暗号化された経路を作ります。公衆Wi-Fiなど、信頼できないネットワークを通る通信を保護する用途があります。ただし、サーバーから先の通信の保護は、接続先のHTTPSの有無などにも左右されます。VPN事業者は通信を中継する立場になるため、そのサービスの取り扱いやプライバシー方針も確認が必要です。</p>
+<p>英国の国家サイバーセキュリティセンターは、組織が異なる場所の端末を安全につなぐ用途としてVPNを説明しています。これは組織向けの案内であり、特定の個人向けサービスの安全性を保証するものではありません。個人がサービスを選ぶ際は、提供元、契約条件、対応機器、解約方法を個別に確かめます。</p>
+<h3>ブラウザーの履歴と通信経路は別の話</h3>
+<p>通常モードでVPNを使っても、ブラウザーが閲覧履歴を保存する設定なら端末に履歴が残ります。逆にシークレットモードでも、VPNを使っていなければ、それだけでVPNの通信経路が追加されるわけではありません。端末に何を残したくないのか、ネットワーク上で何を守りたいのかを分けて考えると、必要な設定を選びやすくなります。</p>
+<p>HTTPSも、ウェブサイトとの通信を守るための別の仕組みです。VPNとHTTPSは置き換え関係ではなく、保護する範囲が異なります。鍵の表示や暗号化だけで、アクセス先の事業者が必ず信頼できると判断することもできません。</p>
+<h2>アクセス先には何が分かる？</h2>
+<h3>ログインするとアカウントと結び付く</h3>
+<p>シークレットモードでは、通常のウィンドウでログイン中のサイトに自動で入らない場合があります。しかし自分でアカウントにログインすれば、そのサービスはログイン先のアカウントに応じて操作を処理します。Googleも、アクセス先のウェブサイトとそこで使われるサービスによるデータの収集方法は変わらないと説明しています。</p>
+<p>検索、購入、投稿など、サービス内で行った操作がどのように保存されるかは、各サービスの仕様や設定によります。ブラウザーを閉じても、サービス側に保存された注文や投稿が自動で取り消されるわけではありません。必要に応じてサービス側の履歴やプライバシー設定を確認してください。</p>
+<h3>ネットワーク管理者などに見える範囲もある</h3>
+<p>Googleは、アクセスしたサイトや学校、勤務先、インターネット接続事業者などには、シークレットモードでのアクティビティが知られる可能性があると説明しています。誰に何が見えるかは、接続方法、HTTPS、VPN、組織の管理方式によって異なります。常にすべてが見える、あるいは完全に見えない、と一律に決めつけないことが重要です。</p>
+<p>VPNを使った場合も、接続先サイトにはVPNサーバーのアドレスが見える場合がありますが、ログイン情報やCookieなどで利用者が識別される可能性は残ります。会社や学校が管理する機器では、個人の判断で監視や制限を回避せず、決められた接続方法を使ってください。</p>
+
+<p>{{inline_two}}</p>
+<p><img src="/img/f7a6d3f3d2ea72cf.jpg" alt=""></p><h2>偽サイトや不正ログインまで防げる？</h2>
+<h3>アクセス先の確認は別に必要</h3>
+<p>シークレットモードでもVPNでも、偽のログイン画面に自分で入力した情報を自動的に取り戻すことはできません。警察庁はフィッシングを「偽のメールやＳＭＳ（携帯電話のショートメッセージ）で偽サイトに誘導し、ＩＤやパスワードなどの情報を盗んだり」する手口と説明しています。届いたリンクを急いで開くのではなく、普段使っている公式アプリや確認済みのブックマークからアクセスしましょう。</p>
+<p>不審な画面にIDやパスワードを入力した場合は、そのサービスの公式窓口やヘルプから対応方法を確認します。警察庁は、普段利用しているIDやパスワードを入力してしまった場合、同じ情報を使うすべてのサービスで速やかにパスワード等を変更するよう案内しています。追加認証やログイン履歴の確認も、各サービスの機能に応じて検討してください。</p>
+<h3>端末の保護も組み合わせる</h3>
+<p>ブラウザーやOSの更新、端末の画面ロック、信頼できない拡張機能を入れないことも基本です。シークレットモードは端末内の悪意あるソフトを除去する機能ではありません。VPNもすべてのマルウェアを防ぐ製品ではないため、両方を使っていることだけを理由に不審な添付ファイルや認証要求を安全と判断しないようにします。</p>
+<p>また、家族の端末と会社支給の端末では、確認すべきことが異なります。家族で共有する端末なら、ダウンロード先や保存したブックマークを本人同士で確認できます。会社支給の端末では、業務記録の保存や利用できるVPNが定められている場合があります。困ったときは独自に設定を変えず、所属先の管理者に問い合わせましょう。</p><p>外出先で共有Wi-Fiを利用する場合も、接続先の名前だけで安全性を判断しないことが大切です。施設側が案内する正式な接続方法を確認し、入力画面で不必要な情報を求められたら立ち止まります。VPNを利用するときは接続状況をアプリで確認し、接続できないまま機密情報の操作を続けないようにします。利用後はログアウトや保存先の確認までを一連の作業にすると、ブラウザーとサービスの両方に残る情報を見落としにくくなります。</p><p>突然、偽の警告画面が出た場合は、<a href="/2026/12/03/fake-support-warning-first-response/">偽のサポート警告が出たときの初動</a>も確認してください。</p><h2>使い分けるときのチェック</h2>
+<h3>目的を一つずつ確認する</h3>
+<p>共有パソコンでブラウザーの履歴を残しにくくしたいなら、シークレットモードの終了条件とファイルの保存先を確認します。外出先のネットワークで通信経路を保護したいなら、VPNの提供元と接続状態、HTTPSを確認します。サイトへのログインを守りたい場合は、公式サイトへのアクセス、サービスごとに異なるパスワード、利用可能な追加認証を検討します。</p>
+<p>たとえば旅行先の共有端末で予約内容を見る場合、別のブラウザーセッションを使っても、予約サイトにはログイン操作が伝わります。利用後はサイトからログアウトし、開いたシークレット ウィンドウをすべて閉じ、ダウンロードした予約票を端末に残していないか確認します。VPNを使う場合も、信頼できる提供元と接続先を別々に確認することが必要です。</p>
+<p>まとめると、シークレットモードは主に端末のブラウザーに残る情報、VPNは主に通信経路を扱います。守る相手や場所は同じではありません。両方の限界を知ったうえで、接続先とアカウント、端末の安全を組み合わせて確認しましょう。</p>
+<p>使い分けを決めるときは、最初に「同じ端末を使う人に履歴を見られたくない」「外出先の通信を保護したい」「偽サイトへの入力を防ぎたい」のどれが目的かを書き出します。前者はブラウザーに残る情報、次は通信経路、最後はアクセス先と認証の確認が中心です。複数の目的がある場合は一つの機能にまとめて頼らず、それぞれに対応する方法を選びましょう。</p><p>サービスやブラウザーの機能は更新されることがあります。操作方法や保存される情報が気になるときは、利用中の製品名と端末の種類を確認し、提供元の最新のヘルプを参照してください。この記事のChromeの説明はパソコン版の案内を基にしています。スマートフォンや別のブラウザーでは画面名や設定方法が異なる場合があります。</p><h2>出典</h2><ul><li><a href="https://support.google.com/chrome/answer/95464?hl=ja">Google Chrome ヘルプ「シークレット モードでブラウジングする」</a></li><li><a href="https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html">警察庁「フィッシング対策」</a></li><li><a href="https://www.ncsc.gov.uk/collection/device-security-guidance/infrastructure/virtual-private-networks">英国NCSC「Virtual Private Networks」</a></li></ul></article><p><a href="/">← VPNセキュリティラボ のトップへ</a></p></main><footer class="site">© 2026 VPNセキュリティラボ</footer></body></html>

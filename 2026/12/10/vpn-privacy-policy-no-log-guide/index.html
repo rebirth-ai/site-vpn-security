@@ -1,0 +1,131 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VPN事業者のプライバシーポリシーとログ方針の読み方｜記録されるデータと確認すべきポイント | VPNセキュリティラボ</title><meta name="description" content=""><link rel="canonical" href="https://vpn-security-lab.com/2026/12/10/vpn-privacy-policy-no-log-guide/">
+<meta property="og:type" content="article"><meta property="og:title" content="VPN事業者のプライバシーポリシーとログ方針の読み方｜記録されるデータと確認すべきポイント | VPNセキュリティラボ"><meta property="og:url" content="https://vpn-security-lab.com/2026/12/10/vpn-privacy-policy-no-log-guide/"><meta property="og:site_name" content="VPNセキュリティラボ">
+<style>:root{--fg:#222;--bg:#fafafa;--link:#00695c;--hd:#00695c;--hdfg:#fff;--nt:#f1f1f1;--ac:#00695c;--h2bg:#f3f3f3;--bd:#e0e0e0;--card:#fff}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;color:var(--fg);background:var(--bg)}
+a{color:var(--link)}header.site{background:var(--hd);color:var(--hdfg);padding:14px 16px}header.site a{color:var(--hdfg);text-decoration:none;font-weight:700;font-size:1.2rem}
+header.site p{margin:2px 0 0;font-size:.8rem;opacity:.8}.notice{background:var(--nt);color:var(--fg);font-size:.8rem;padding:8px 16px;text-align:center}
+main{max-width:820px;margin:0 auto;padding:20px 16px 40px}article img{max-width:100%;height:auto}article iframe{max-width:100%}
+h1{font-size:1.6rem;line-height:1.4;margin:.2em 0 .3em}.date{font-size:.85rem;opacity:.7;margin-bottom:1.2em}
+article h2{border-left:5px solid var(--ac);padding:.3em .6em;background:var(--h2bg);font-size:1.3rem;margin-top:2em}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}article td,article th{border:1px solid var(--bd);padding:6px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:14px}.cards li{border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--card)}
+.cards a{display:flex;gap:12px;text-decoration:none;color:inherit;padding:10px}.cards img{width:120px;height:80px;object-fit:cover;flex:none;border-radius:4px}
+.cards .t{font-weight:700;line-height:1.5}.cards .d{font-size:.8rem;opacity:.7}.pager{display:flex;justify-content:space-between;margin-top:24px}
+footer.site{border-top:1px solid var(--bd);padding:20px 16px;text-align:center;font-size:.8rem;opacity:.8}</style></head><body>
+<header class="site"><a href="/">VPNセキュリティラボ</a><p>VPN とネットの安全の基礎知識</p></header><div class="notice">現在サイトを復旧中のため、一部の画像やページを表示できない場合があります。</div>
+<main><article><h1>VPN事業者のプライバシーポリシーとログ方針の読み方｜記録されるデータと確認すべきポイント</h1><div class="date">2026-12-10</div><p><img src="/img/9090f0d1e1ad33d1.jpg" alt=""></p><p>VPN（Virtual Private Network）サービスを選ぶ際、多くの事業者の公式サイトで「完全ノーログ」「ログを一切保持しません」といった宣伝文句を目にします。しかし、実際に利用規約やプライバシーポリシー（個人情報保護方針）を細かく読み解くと、サービス維持や不正利用防止のために一部の接続情報やアカウント情報が記録されているケースは少なくありません。</p>
+
+<p>VPNは通信を暗号化して盗聴や改ざんを防ぐ強力な手段ですが、利用者がアクセスするすべての通信は一度VPN事業者のサーバーを経由します。つまり、インターネットサービスプロバイダ（ISP）や公衆Wi-Fiの管理者から隠した通信情報が、今度はVPN事業者に渡る構造になっています。そのため、事業者が「どのようなデータを」「どのくらいの期間」「何の目的で」記録しているかを正確に把握することが極めて重要です。</p>
+
+<p>この記事では、VPN事業者が技術的に把握できる情報の範囲から、一般に「ログ」と呼ばれるデータの種類、プライバシーポリシーで必ず確認すべき具体的項目、そして宣伝に惑わされず客観的な信頼性を評価する方法まで詳しく解説します。</p>
+
+<h2>VPN利用時に事業者が把握できる通信情報の範囲</h2>
+
+<p>VPNを利用すると、端末からVPNサーバーまでの通信区間が暗号化されます。これにより、公衆Wi-Fiなどのローカルネットワーク上で第三者がパケットを傍受しても、内容を解読することはできません。総務省のセキュリティ案内でも「無線LANの利用に当たっては、必要なセキュリティ対策を講じなければ、通信内容が盗み見られるなどの被害が発生する場合があります。」と指摘されている通り、暗号化されていない公衆無線LANでの盗聴対策としてVPNやHTTPSなどの暗号化技術は有効です。</p>
+
+<p>しかし、暗号化された通信はVPNサーバーに到達した時点で一度復号（解読）され、そこから目的のWebサイトやサービスへ送信されます。この仕組み上、VPN事業者側のサーバーでは技術的に以下の情報を把握することが可能です。</p>
+
+<ul>
+<li><strong>接続元の実IPアドレス:</strong> 利用者の自宅回線やモバイル回線に割り当てられたIPアドレス</li>
+<li><strong>VPN接続の開始・終了時刻（タイムスタンプ）:</strong> 利用者がいつVPNサーバーに接続し、切断したか</li>
+<li><strong>接続先VPNサーバーの場所:</strong> どの国のどのサーバーを経由したか</li>
+<li><strong>送受信されたデータ量（帯域使用量）:</strong> 一回のセッションで消費されたギガバイト数</li>
+<li><strong>アクセス先サーバーのIPアドレスやドメイン名:</strong> DNSクエリや接続先ホスト名</li>
+</ul>
+
+<p>なお、アクセス先のWebサイトがHTTPS（SSL/TLS）で保護されている場合、通信内容そのもの（入力したパスワードや閲覧ページの具体的な本文など）はWebサイトと端末間で暗号化されているため、VPN事業者であっても中身を直接見ることはできません。ただし、どのサイト（ドメイン）にアクセスしたかというメタデータはVPN事業者のサーバーを通過するため、事業者のログ方針がプライバシー保護の鍵を握ります。</p>
+
+<p>{{inline_one}}</p>
+
+<p><img src="/img/51e0c746d2fa9cec.jpg" alt=""></p><h2>「ノーログ」の定義とログの主な分類</h2>
+
+<p>ひとくちに「ログ（記録）」と言っても、その内容は多岐にわたります。VPN事業者が「ノーログポリシー（ログ不保持方針）」を謳っている場合でも、すべての記録が完全にゼロであることを意味するとは限りません。一般的にVPNにおけるログは、以下の3つに大別されます。</p>
+
+<h3>1. アクティビティログ（利用履歴ログ）</h3>
+<p>アクティビティログとは、利用者がVPN接続中に行った具体的なインターネット行動の記録です。これには以下の情報が含まれます。</p>
+<ul>
+<li>閲覧したWebサイトのURLやドメイン履歴</li>
+<li>検索エンジンの検索キーワード</li>
+<li>利用したアプリケーションや通信プロトコル</li>
+<li>DNSリクエスト（名前解決の履歴）</li>
+<li>送受信したファイルやメッセージの内容</li>
+</ul>
+<p>プライバシー保護を重視する有料VPNの多くは、このアクティビティログを一切記録・保存しないことを明記しています。もしアクティビティログが記録されている場合、利用者のオンライン行動が事業者に完全に把握されるため、匿名性やプライバシー保護の観点から大きなリスクとなります。</p>
+
+<h3>2. コネクションログ（接続ログ・メタデータ）</h3>
+<p>コネクションログとは、VPN接続そのものに関する技術的な付随情報（メタデータ）です。主な項目は以下の通りです。</p>
+<ul>
+<li>接続日時および切断日時</li>
+<li>接続元の実IPアドレス</li>
+<li>割り当てられたVPNサーバーのIPアドレス</li>
+<li>セッションごとのデータ転送量</li>
+<li>同時接続デバイス数やOSのバージョン</li>
+</ul>
+<p>コネクションログは、サーバーの混雑状況の緩和、同時接続台数制限の管理、ネットワーク障害のトラブルシューティング、スパム送信などの不正利用防止を目的に収集されることがあります。厳格なノーログVPNでは接続元IPアドレスや正確なタイムスタンプすら保存しないか、セッション終了と同時にメモリ（RAM）上から即座に破棄する運用をとっています。</p>
+
+<h3>3. アカウント情報・課金情報</h3>
+<p>サービスの契約・管理に必要な情報です。メールアドレス、決済手段（クレジットカード、PayPal、暗号資産など）、契約プランの更新日などが該当します。これは通信そのもののログではありませんが、アカウント情報とコネクションログが結びつけられると、特定の利用者を識別できる可能性があるため、どのような保管方法がとられているかを確認する必要があります。</p>
+
+<h2>プライバシーポリシーで必ず確認したい4つの重要項目</h2>
+
+<p>VPNサービスを契約する前に、公式サイトのフッターなどにある「Privacy Policy」ページを開き、以下の4つのポイントがどのように記載されているかを確認しましょう。</p>
+
+<h3>1. 「何を保存しないか」だけでなく「何を保存するか」の明記</h3>
+<p>多くのポリシーには「閲覧履歴は保存しません」と大きく書かれていますが、重要なのはその後に続く「We may collect（収集する可能性がある情報）」の項目です。接続元IPアドレス、デバイス識別子、セッション時間などが例外として収集対象に含まれていないかを注意深く読み取る必要があります。</p>
+
+<h3>2. データの保持期間と消去プロセスの具体性</h3>
+<p>仮に障害対応や同時接続制限のために一時的な接続データを保持する場合でも、「セッション終了時に即時破棄されるのか」「15分間だけ一時メモリに保持されるのか」「数週間〜数カ月保管されるのか」といった保持期間が明確に規定されているかを確認します。保持期間が明記されていないサービスは注意が必要です。</p>
+
+<h3>3. 法執行機関や第三者への開示方針</h3>
+<p>警察や裁判所などの法執行機関からログの開示請求があった際の対応方針も重要です。厳格なノーログサービスの場合、「そもそも識別可能なログを保持していないため、開示命令を受けても提出できるデータが存在しない（There is no data to provide）」という旨が記載されています。</p>
+
+<h3>4. 運営法人の所在地（管轄法域）</h3>
+<p>VPN事業者が登記されている国や地域（管轄法域）の法律も、ログ方針に直接影響を与えます。データ保持法（通信ログの長期間保管を事業者に義務付ける法律）が存在する国や、国際的な情報共有同盟（5アイズ・9アイズ・14アイズなど）に加盟している国の事業者の場合、法的な要請によってログの記録や提出を強制されるリスクがあります。プライバシー重視のサービスでは、データ保持義務のない法域（英領バージン諸島、パナマ、スイスなど）に拠点を置くケースが多く見られます。</p>
+
+<p>{{inline_two}}</p>
+
+<p><img src="/img/2f29bdaa9e9225d5.jpg" alt=""></p><h2>宣伝文句だけで判断しないための客観的な信頼性チェック</h2>
+
+<p>事業者が自社サイトでどれほど「ノーログ」を主張していても、内部の運用実態を利用者が外から直接確かめることは困難です。そのため、客観的な証拠や技術的基盤に基づいて信頼性を判断することが欠かせません。</p>
+
+<h3>独立した第三者機関によるセキュリティ監査（Auditing）</h3>
+<p>信頼性の高いVPN事業者は、PwC（プライスウォーターハウスクーパース）、Deloitte（デロイト）、KPMG、Cure53などの著名な第三者監査機関を招き、自社のサーバー構成やコードが本当にログを記録していないかを定期的に監査させています。プライバシーポリシー内に監査の実施実績や監査報告書の要約が公開されているかどうかは、客観的判断の有力な指標になります。</p>
+
+<h3>RAM専用サーバー（ディスクレス運用）の導入</h3>
+<p>従来のサーバーはハードディスク（HDD）やSSDにオペレーティングシステムやログを書き込みますが、最新の安全なVPNでは、すべての処理を揮発性メモリ（RAM）上だけで実行する「RAM専用サーバー」を導入しています。この仕組みでは、サーバーの電源が切断または再起動された瞬間にメモリ内の全データが物理的に消滅するため、意図せずログがドライブに残存したり、機器が押収されてデータを復元されたりするリスクを根本から防ぐことができます。</p>
+
+<h3>透明性レポート（Transparency Report）の公開状況</h3>
+<p>定期的に「各国政府や捜査機関から何件の情報開示請求を受け、ログが存在しないため何件断ったか」を公表する透明性レポートを発行している事業者もあります。こうした活動を継続しているサービスは、運用姿勢の透明性が高いと判断できます。</p>
+
+<h2>無料VPNや不明瞭なサービスを利用する際のリスク</h2>
+
+<p>無料で提供されているVPNアプリや、運営元が不透明な格安サービスには特に警戒が必要です。VPNサーバーの維持や大容量通信には多額のインフラ費用がかかります。有料プランの課金がないにもかかわらずサービスを提供している場合、以下のような方法で収益化を図っている恐れがあります。</p>
+
+<ul>
+<li><strong>利用者の通信履歴や属性情報の広告業者への転売:</strong> 行動ターゲティング広告のためにアクセスログが収集・販売される</li>
+<li><strong>端末へのトラッカーやマルウェアの埋め込み:</strong> アプリを通じて個人情報や端末情報を不正に取得する</li>
+<li><strong>端末の通信帯域を他者に又貸しする仕組み:</strong> 利用者の端末がP2Pノードとして利用され、知らないうちに他人の通信の中継点にされる</li>
+</ul>
+
+<p>イギリスの国家サイバーセキュリティセンター（NCSC）のガイダンス「Virtual Private Networks (VPNs)」においても、「VPNは暗号化されたネットワーク接続であり、信頼できないネットワーク上で移動中のデータの安全を確保する手段の一つです。」と述べられていますが、同時にVPNを利用することは「通信の保護をVPN事業者に委ねる」ことでもあるため、信頼できる構成と事業者を選ぶことが大前提となります。</p>
+
+<h2>契約前に実践できるプライバシー確認手順のまとめ</h2>
+
+<p>VPNサービスを検討する際は、以下のチェックリストに沿ってプライバシーポリシーと仕様を確認することをおすすめします。</p>
+
+<ol>
+<li><strong>プライバシーポリシーの「収集する情報」の章を確認する:</strong> 閲覧履歴・DNSクエリ・接続元IPアドレスが非保持の対象に含まれているか確かめる。</li>
+<li><strong>第三者監査のレポートが公開されているか確認する:</strong> 監査を行った専門機関名と監査時期が明記されているか調べる。</li>
+<li><strong>サーバーの技術仕様を確認する:</strong> RAM専用サーバーなどの物理的なログ残存防止策が導入されているかを見る。</li>
+<li><strong>運営企業の所在地と管轄法域を調べる:</strong> データ保持義務や過度な監視規制のない国に設立されているか確認する。</li>
+<li><strong>過度な無料サービスや素性の知れないアプリを避ける:</strong> 運営実態とプライバシー規約が明確な信頼できるサービスを選択する。</li>
+</ol>
+
+<p>VPNは設定ひとつで手軽に通信を保護できる便利なツールですが、万能の防壁ではありません。事業者のログ方針を客観的に見極め、正しく理解した上で自分に合った安全なサービスを活用しましょう。</p>
+
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/">総務省：無線LAN（Wi-Fi）の安全な利用（セキュリティ確保）について</a></li>
+<li><a href="https://www.ncsc.gov.uk/collection/device-security-guidance/infrastructure/virtual-private-networks">英国NCSC：Virtual Private Networks (VPNs)</a></li>
+</ul>
+</article><p><a href="/">← VPNセキュリティラボ のトップへ</a></p></main><footer class="site">© 2026 VPNセキュリティラボ</footer></body></html>
